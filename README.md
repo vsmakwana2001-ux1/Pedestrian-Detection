@@ -1,6 +1,6 @@
 # Pedestrian Detection
 
-Python scripts generated from `Copy of Tutorial 4_ Object Detection using Pre-trained Models.ipynb - Colab.pdf` for pedestrian detection and related sensor-fusion demonstrations.
+Python scripts generated for pedestrian detection and related sensor-fusion demonstrations.
 
 ## Scripts
 
